@@ -1,0 +1,11 @@
+{
+  "id": "digital-rain",
+  "name": "Digital Rain",
+  "version": "1.0.0",
+  "kind": "theme",
+  "entry": "config.json",
+  "description": "Glowing green code on a black strip streaked like falling rain, with the focused workspace lit up and a pale green clock, set in PT Mono. Green ink on paper in light.",
+  "author": "alexandrebucci",
+  "minimumVersion": "0.22.0",
+  "screenshot": "preview.png"
+}
