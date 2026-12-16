@@ -1,0 +1,11 @@
+{
+  "id": "vaporwave",
+  "name": "Vaporwave",
+  "version": "1.0.0",
+  "kind": "theme",
+  "entry": "config.json",
+  "description": "Pastel pink and turquoise keys with a hard cyan shadow on a pink-to-blue strip, a violet focused workspace and a clock in Osaka. Deep purple in dark.",
+  "author": "alexandrebucci",
+  "minimumVersion": "0.22.0",
+  "screenshot": "preview.png"
+}
