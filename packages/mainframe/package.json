@@ -1,0 +1,11 @@
+{
+  "id": "mainframe",
+  "name": "Mainframe",
+  "version": "1.0.0",
+  "kind": "theme",
+  "entry": "config.json",
+  "description": "A mainframe terminal: green text and turquoise fields on black in dark, and green-bar printout paper in light, set in Andale Mono.",
+  "author": "alexandrebucci",
+  "minimumVersion": "0.22.0",
+  "screenshot": "preview.png"
+}
